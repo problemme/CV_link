@@ -11,6 +11,7 @@
         <div class="card">
           <h3 class="company">{{ intern.company }}</h3>
           <div class="role">{{ intern.role }}</div>
+          <div class="period">{{ intern.period }}</div>
           <ul class="details">
             <li v-for="(detail, i) in intern.details" :key="i">
                 <span v-if="typeof detail === 'string'">{{ detail }}</span>
@@ -30,42 +31,36 @@
 const internships = [
     {
         company: 'TikTok',
-        role: 'LLM-driven Agent Front-end Development Intern',
+        role: 'Ads Recommendation Infrastructure Engineer Intern',
+        period: '03/2026 – 05/2026',
         details: [
-            'Design front-end pages for Coze with VUE framework,solving communication problems of json data between front-end and back-end with Websocket',
-            'Developed streaming UI components using Server-Sent Events (SSE), enabling incremental rendering of model outputs and improving interactive responsiveness'
+            'Built a Java-based automated testing framework for an ad-mediation SDK, automating over 1k test cases and cutting manual regression testing by one week',
+            'Redesigned negative-sampling strategies for Fountain sampling, improving Recall@50 by 21% (relative) over the uncorrected baseline and achieving an AUC of 0.72',
+            'Built streaming (Kafka) and batch (Hudi) training-data pipelines for a multi-task live-stream ranking model'
         ]
     },
     {
-        company: 'XIAOMI',
-        role: 'Autonomous Driving Simulation Test Development Intern',
+        company: 'Xiaomi',
+        role: 'Simulation Development Engineer Intern',
+        period: '07/2025 – 09/2025',
         details: [
-            'Develop navigation-related evaluators based on actual vehicle data from the back-end channel and build a decision-making system for analysis, achieving an accuracy rate of 80%',
-            'Develop the simulation evaluator’s back-end interface (Python),define the interface Proto in support of completing the annotation and configuration at the front end',
-            'Improve the visualization of self-driving information at the front-end webpage by adding the acceleration part'
-    ]
+            'Built navigation evaluators from real-vehicle log data and a decision-making analysis system, achieving 80% accuracy on driving scenarios',
+            'Developed the simulation evaluator’s Python back end and defined Protocol Buffers interfaces for front-end annotation and configuration'
+        ]
     },
     {
-        company: 'State Grid Subsidiary',
-        role: 'AI Algorithm Intern',
+        company: 'State Grid',
+        role: 'Image Algorithm Engineer Intern',
+        period: '07/2024 – 09/2024',
         details: [
-  {
-    text: 'Based on Tesseract, optimize the model recognition performance for grayscale images by 12%'
-  },
-  {
-    text: 'Design an invoice recognition web interface using Streamlit for users to return the identification text',
-    link: 'https://github.com/problemme/-/blob/main/OCR_front_end',
-    linkText: 'OCR_front_end'
-  }
-]
-
-    },
-    {
-        company: 'HUACHUANG Securities',
-        role:'Fixed Income Research Intern',
-        details: [
-            'Use SQL and EXCEL to collect and analyze the ifind bond index, and fit the sample bar interpolation function',
-            'Use python decision tree to classify user behavior, maximize information gain, and analyze the relationship between insurance principal and insurance period'
+            {
+                text: 'Improved Tesseract-based OCR accuracy on grayscale invoice images by 12% through image preprocessing'
+            },
+            {
+                text: 'Built a Selenium-based scraping pipeline that collected over 1k images to construct annotated training datasets, and a Streamlit web interface for OCR invoice recognition',
+                link: 'https://github.com/problemme/-/blob/main/OCR_front_end',
+                linkText: 'OCR_front_end'
+            }
         ]
     }
 ]
@@ -90,6 +85,12 @@ const internships = [
   font-weight: 600;
   margin-bottom: 20px;
 }
+.period {
+  font-size: 0.85rem;
+  color: #888;
+  margin-top: 4px;
+}
+
 .timeline {
   position: relative;
   display: flex;

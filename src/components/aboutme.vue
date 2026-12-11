@@ -3,22 +3,22 @@
     <h2 class="title">About Me</h2>
     <div class="about-layout">
       <p>
-        I am a senior undergraduate majoring in Computational Mathematics at Jilin University,
-        with strong interests in Computer Science, Data Science, and AI.
-        My experience spans front-end development, simulation systems for autonomous driving,
-        and machine learning research, where I have worked with Python, C++, Vue and deep learning
-        models such as Transformer and Mamba.
-        I am applying for a CS / DS / AI Master program to further strengthen my theoretical
-        foundation and build intelligent systems to address real-world problems.
+        I am a Master of Computer Science student at Emory University (09/2026 – 06/2028, expected),
+        with an undergraduate background in Computational Mathematics from Jilin University.
+        My industry experience spans ads recommendation infrastructure at TikTok, autonomous-driving
+        simulation at Xiaomi, and OCR algorithms at State Grid.
+        At Emory, my research focuses on real-time multimodal and physiological data — fusing VR scene state,
+        gaze and hand tracking, and EEG cognitive load to model learner performance.
+        I enjoy building machine learning systems end to end, from data pipelines to models.
       </p>
     </div>
     <!-- 技能与联系方式 -->
     <section class="info-bottom">
     <div class="info-block">
     <h3>Skills</h3>
-    <p><strong>Programming:</strong> Python · C++ · SQL · JavaScript</p>
-    <p><strong>Tools:</strong> Git · Linux · Docker</p>
-    <p><strong>Research:</strong> Numerical Methods · Simulation · Optimization</p>
+    <p><strong>Languages:</strong> Python · C++ · Java</p>
+    <p><strong>Systems &amp; Tools:</strong> Kafka · Protocol Buffers · Docker · FastAPI · Git · Linux · SQL</p>
+    <p><strong>Machine Learning:</strong> PyTorch · Two-Tower Retrieval · Transformer · Mamba · LSTM/RNN · Kalman Filters · SLAM</p>
   </div>
 
   <div class="info-block">
@@ -28,6 +28,9 @@
     </p>
     <p><strong>GitHub:</strong>
       <a href="https://github.com/problemme" target="_blank">github.com/problemme</a>
+    </p>
+    <p><strong>LinkedIn:</strong>
+      <a href="https://www.linkedin.com/in/xinyue-xia-68135b331" target="_blank">linkedin.com/in/xinyue-xia-68135b331</a>
     </p>
   </div>
 </section>
@@ -52,12 +55,12 @@
   color: #2c3e50;
 }
 .info-bottom {
-  max-width: 720px;
+  max-width: 960px;
   margin: 0 auto;
   padding: 48px 24px 80px;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 64px;
+  gap: 48px;
 }
 
 .info-block h3 {
@@ -72,10 +75,11 @@
   align-items: flex-start;
   gap: 12px;
   margin: 8px 0;
+  overflow-wrap: break-word;
 }
 
 .info-block strong {
-  width: 110px;
+  width: 140px;
   font-weight: 600;
   flex-shrink: 0;
 }

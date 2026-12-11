@@ -35,45 +35,32 @@
 
   const research = [
   {
-    title: 'Automatic Composition Based on Mamba',
-    affiliation: 'Jilin University · Research Assistant',
-    desc: 'Music generation and quality prediction using sequence models.',
+    title: 'Real-time Multimodal Data Fusion for Learner Modeling',
+    affiliation: 'Emory University · IMMersed Lab · Research Assistant · Present',
+    desc: 'Fusing VR scene, behavioral and EEG signals to analyze learner performance.',
     details: [
-      'Preprocessed symbolic music into time-series representations',
-      'Systematically optimize key hyperparameters including learning rate, number of layers, and neurons',
-      'Evaluated generation quality of Bach-style compositions'
+      'Built a 91 Hz real-time data bridge fusing Unity scene state, instructor state, gaze and hand tracking, and object information with EEG cognitive load into a unified input for a motion agent',
+      'Trained a LightGBM motion agent on the fused features for learner performance analysis, and ran auxiliary MLP experiments to validate the model and feature design'
     ]
   },
   {
-    title: 'Kalman Filter & SSM for Human Pose Prediction',
-    affiliation: 'Jilin University · Graduation Thesis',
-    desc: 'Sensor fusion and state-space modeling for motion prediction.',
+    title: 'Multi-device Physiological Data Platform',
+    affiliation: 'Emory University · PhysioLabXR · Collaborator · Present',
+    desc: 'Collecting and analyzing physiological signals from consumer and research devices.',
     details: [
-      'Rebuilt EgoLocate 3D human pose system',
-      'Conducte comparative experiments on visual-inertial inputs',
-      'Replaced RNN layers with Mamba, achieving ~10% improvement'
-    ]
-  },
-  {
-    title: 'Linear Regression of PM10 & PM2.5',
-    affiliation: 'NUS Summer School',
-    desc: 'Statistical analysis of particulate matter concentrations.',
-    details: [
-      'Analyzed distribution similarity using Q-Q plots',
-      'Built regression model with R² = 0.7381'
-    ]
-  },
-  {
-    title: 'Cross-lingual Fanfiction Data Platform',
-    affiliation: 'Independent Project',
-    desc: 'A system for large-scale text collection and translation.',
-    details: [
-      'Designed a crawler-based pipeline for text archiving',
-      'Integrated machine translation to improve accessibility',
-      'Built a web interface for search and reading'
+      'Built a multi-device physiological data platform with phone motion, Apple Watch, Oura Ring and EEG as signal inputs, analyzed with the Qwen API'
     ],
-    link: 'https://github.com/problemme/Whatsyourfavorite',
-    linkText: 'Whatsyourfavorite'
+    link: 'https://github.com/PhysioLabXR',
+    linkText: 'PhysioLabXR'
+  },
+  {
+    title: 'Human Pose Prediction with Kalman Filters & SSMs',
+    affiliation: 'Jilin University · Undergraduate Thesis · 02/2025 – 06/2025',
+    desc: 'Sensor fusion and state-space modeling for 3D human pose estimation.',
+    details: [
+      'Rebuilt the EgoLocate 3D human-pose estimation pipeline on SLAM and validated its perception module on visual-inertial (IMU + camera) inputs',
+      'Replaced the final RNN layer with a Mamba state-space layer and designed comparative experiments across visual-inertial input configurations to evaluate robustness'
+    ]
   }
 ]
 </script>
