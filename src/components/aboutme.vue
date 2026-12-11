@@ -24,7 +24,7 @@
   <div class="info-block">
     <h3>Contact</h3>
     <p><strong>Email:</strong>
-      <a href="mailto:xinyuexia123@gmail.com">xinyuexia123@gmail.com</a>
+      <a href="mailto:xinyue.xia@emory.edu">xinyue.xia@emory.edu</a>
     </p>
     <p><strong>GitHub:</strong>
       <a href="https://github.com/problemme" target="_blank">github.com/problemme</a>
